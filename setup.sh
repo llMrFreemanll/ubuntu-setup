@@ -23,7 +23,7 @@ echo "Actualización completada..."
 
 echo "Instalando herramientas basicas..."
 
-sudo apt-get install -y git curl wget
+sudo apt-get install -y git open-vm-tools-desktop curl wget
 
 echo "Herramientas basicas completado"
 
