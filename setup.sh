@@ -45,11 +45,6 @@ echo "VS Code completado..."
 
 echo "Configurando Git..."
 
-read -rp "Introduce tu nombre para Git: " GIT_NAME
-read -rp "Introduce tu correo para Git: " GIT_EMAIL
-
-git config --global user.name "$GIT_NAME"
-git config --global user.email "$GIT_EMAIL"
 git config --global init.defaultBranch "main"
 git config --global core.editor "code --wait"
 git config --global core.autocrlf input
